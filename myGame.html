@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Game</title>
+    <style>
+        *{
+            margin: 0;
+            overflow: hidden;
+        }
+    </style>
+
+</head>
+
+    <body>
+        <canvas id="canv"></canvas>
+        <!--Engine Files-->
+        <script src="./engine/Component.js"></script>
+        <script src="./engine/GameObject.js"></script>
+        <script src="./engine/Scene.js"></script>
+        <script src="./engine/Input.js"></script>
+        <script src="./engine/Engine.js"></script>
+        <script src="./engine/Vector2.js"></script>
+        <script src="./engine/Time.js"></script>
+        <script src="./engine/Collisions.js"></script>
+        <script src="./engine/CameraGameObject.js"></script>
+        <script src="./engine/SceneManager.js"></script>
+
+
+        <!--Engine/Component Files-->
+        <script src="./engine/components/Camera.js"></script>
+        <script src="./engine/components/RigidBody.js"></script>
+        <script src="./engine/components/Collider.js"></script>
+        <script src="./engine/components/Text.js"></script>
+        <script src="./engine/components/Polygon.js"></script>
+        <script src="./engine/components/Transform.js"></script>
+
+    
+
+        <!--Game Files-->
+        <script src="./game/components/OctoController.js"></script>
+        <script src="./game/components/LivesController.js"></script>
+        <script src="./game/components/RocketController.js"></script>
+        <script src="./game/components/StarController.js"></script>
+        <script src="./game/components/StartSceneController.js"></script>
+        <script src="./game/components/AbilityController.js"></script>
+        <script src="./game/components/EndSceneController.js"></script>
+        <script src="./game/components/ShieldController.js"></script>
+        <script src="./game/components/LaserGunController.js"></script>
+        <script src="./game/components/LaserAmmoController.js"></script>
+            <!--Prefabs-->
+        <script src="./game/prefabs/OctoGameObject.js"></script>
+        <script src="./game/prefabs/LivesGameObject.js"></script>
+        <script src="./game/prefabs/RocketGameObject.js"></script>
+        <script src="./game/prefabs/PlatformGameObject.js"></script>"
+        <script src="./game/prefabs/StarGameObject.js"></script>
+        <script src="./game/prefabs/AbilityGameObject.js"></script>
+        <script src="./game/prefabs/ShieldGameObject.js"></script>
+        <script src="./game/prefabs/LaserGunGameObject.js"></script>
+        <script src="./game/prefabs/LaserAmmoGameObject.js"></script>
+        
+
+        <script src="./game/GameProperties.js"></script>
+        <!--Scenes-->
+        <script src="./game/scenes/MainScene.js"></script>
+        <script src="./game/scenes/StartScene.js"></script>
+        <script src="./game/scenes/EndScene.js"></script>
+        <script>
+            SceneManager.loadScene(new StartScene())
+            Engine.start(new GameProperties())
+        </script>    
+
+    </body>
+
+</html>
