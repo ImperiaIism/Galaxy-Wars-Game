@@ -10,4 +10,9 @@ class ShieldController extends Component {
         this.transform.position.y = Math.sin(rot) * spin;
         console.log(this.transform.position);
     }
+    onCollisionEnter(other){
+        if(other.name === "Enemy Rocket Game Object" || other.name === "Octo Game Object"){
+            GameObject.find("Enemy Rocket Game Object").destroy()
+        }
+    }
 }

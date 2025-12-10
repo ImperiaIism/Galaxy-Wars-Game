@@ -12,6 +12,6 @@ class ShieldGameObject extends GameObject{
                 new Vector2 (-1,0)
             ]
         })
-        this.transform.scale = new Vector2(1, 1)
+        this.transform.scale = new Vector2(30, 30)
     }
 }
