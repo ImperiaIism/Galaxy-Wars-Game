@@ -2,7 +2,8 @@ class Engine{
     static layers = ["", "UI"]
     static collisionLayers = [["", ""]]
     //Engine-Specific Code
-    
+    static lastTimestamp = performance.now()
+
     static start(gameProperties){
         if(gameProperties){
             Engine.layers.push(...gameProperties.layers)
@@ -21,10 +22,15 @@ class Engine{
         SceneManager.getActiveScene().start()
         requestAnimationFrame(Engine.gameLoop)
     }
-    static gameLoop(){
+    static gameLoop(timestamp){
+        Time.deltaTime = (timestamp - Engine.lastTimestamp)/1000
+        Engine.lastTimestamp = timestamp
+
+        SceneManager.update()
         Engine.update()
         Engine.draw()
         Input.update()
+        Time.update()
         requestAnimationFrame(Engine.gameLoop)
     }
     static update(){

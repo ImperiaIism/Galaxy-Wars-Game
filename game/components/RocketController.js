@@ -14,7 +14,7 @@ class RocketController extends Component {
         this.initialX = this.transform.position.x
         //Laser Ammo
         this.laserAmmo = 0
-
+        this.spacePressed = false
     }
     update() {
         // Ensure rigidBody exists
@@ -45,7 +45,8 @@ class RocketController extends Component {
         }
         
         // Fire laser on spacebar
-        if (Input.keysDown.includes("Space") && this.laserAmmo > 0) {
+        const spaceIsDown = Input.keysDown.includes("Space")
+        if (spaceIsDown && !this.spacePressed && this.laserAmmo > 0) {
             const laser = new LaserGunGameObject()
             const laserDir = this.transform.position.plus(forward.times(10))
             SceneManager.getActiveScene().instantiate(laser, laserDir)
@@ -56,6 +57,7 @@ class RocketController extends Component {
             }
             this.laserAmmo--
         }
+        this.spacePressed = spaceIsDown
 
         // Terminal velocity
         const speed = this.rigidBody.velocity.magnitude

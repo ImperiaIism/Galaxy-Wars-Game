@@ -3,7 +3,7 @@ class EndSceneController extends Component{
 
     }
     update(){
-        if(Input.keysDown.includes("Enter")){
+        if(Input.keysDown.includes("Delete")){
             SceneManager.loadScene(new StartScene())
         }
     }

@@ -1,4 +1,9 @@
-class Time {
+class Time{
+    /**
+     * The time that has elapsed since our last frame started
+     * See https://docs.unity3d.com/ScriptReference/Time-deltaTime.html
+     * @type {number}
+     */
     static deltaTime = 1/60
 
     static time = 0
