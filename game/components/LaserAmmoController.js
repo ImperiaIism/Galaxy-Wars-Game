@@ -1,5 +1,5 @@
-class LaserAmmoController extends Component{
-    update(){
+class LaserAmmoController extends Component {
+    update() {
         const rocket = GameObject.find("Rocket Game Object")
         if (rocket) {
             const rocketController = rocket.getComponent(RocketController)
