@@ -45,14 +45,14 @@ class RocketController extends Component {
         }
         
         // Fire laser on spacebar
-        if (Input.keysDownThisFrame.includes("Space") && this.laserAmmo > 0) {
+        if (Input.keysDown.includes("Space") && this.laserAmmo > 0) {
             const laser = new LaserGunGameObject()
             const laserDir = this.transform.position.plus(forward.times(10))
             SceneManager.getActiveScene().instantiate(laser, laserDir)
             
             const laserRigidBody = laser.getComponent(RigidBody)
             if (laserRigidBody) {
-                laserRigidBody.velocity = forward.times(200)
+                laserRigidBody.velocity = forward.times(500)
             }
             this.laserAmmo--
         }
@@ -69,13 +69,14 @@ class RocketController extends Component {
             console.log(SceneManager.currentScene)
         }
         
+        
         //Camera Movement
         Camera.main.transform.position.y = this.transform.position.y
         Camera.main.transform.position.x = this.initialX
 
         
 }
-    onCollisionEnter(){
+    onCollisionEnter(other){
         //console.log("Rocket collided with")
         // Resets the Rockets movement // Will need to change later  // Can be used for powerup
         /*if(this.rigidBody) {
@@ -86,6 +87,10 @@ class RocketController extends Component {
         // if(octo && octo.onHit) {
         //     octo.onHit(this.gameObject)
         // }
+        if (other.name == "Enemy Rocket Game Object"){
+            this.gameObject.destroy()
+            SceneManager.loadScene(new EndScene())
+        }
     }
     
     

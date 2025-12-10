@@ -14,7 +14,7 @@ class MainScene extends Scene{
                     this.instantiate(new StarGameObject(), new Vector2(x, y))
                 }
         this.instantiate(new RocketGameObject(), new Vector2(700, 570))
-        
+        this.instantiate(new EnemyRocketGameObject(), new Vector2(700, -500))
         //child.transform.position = new Vector2(10, 0)
         //this.instantiate(new RocketGameObject(), new Vector2(700, 570))
         this.instantiate(new OctoGameObject(), new Vector2(100, 100))

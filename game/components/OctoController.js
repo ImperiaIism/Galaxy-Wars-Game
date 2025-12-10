@@ -16,7 +16,7 @@ class OctoController extends Component {
         }
     }
     onCollisionEnter(){
-        GameObject.find("Lives Game Object").getComponent(LivesController).lives
+        GameObject.find("Lives Game Object").getComponent(LivesController).lives --
         this.gameObject.destroy()
         // if (other.name == 'Shield Game Object'){
         //     this.gameObject.destroy()

@@ -1,6 +1,6 @@
 class LaserGunGameObject extends GameObject{
     constructor(){
-        super('Laser Gun Game Object', {Layer:"Laser"})
+        super('Laser Gun Game Object', {layer:"Laser"})
         this.addComponent(new RigidBody())
         this.addComponent(new LaserGunController())
         this.addComponent(new Collider())
