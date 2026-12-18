@@ -4,7 +4,6 @@ A 2D space-survival game built in vanilla JavaScript and HTML5 Canvas, running o
 
 Fly your rocket through an endless starfield, dodge asteroids and enemy rockets, and pick up power-ups to fight back.
 
-![Gameplay screenshot](screenshot.png)
 
 ## How to Play
 
